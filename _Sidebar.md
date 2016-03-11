@@ -1,6 +1,6 @@
 + TicTacToe
 + BounArrayList(temporary name)
-    -ObjectVisualizer
+    - ObjectVisualizer
         * Structures
             + BounArrayList
         * Building Blocks
