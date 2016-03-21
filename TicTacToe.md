@@ -1,2 +1,2 @@
 # TicTacToe
-TODO: Add information about project.
+TicTacToe folder contains the implementation of Tic-Tac-Toe game, aka X-O-X. ACM Java Task Force library is used to implement the game, and the input is given by the mouse. Both players in the game, each having a mark, tries to fill in a row or column with his mark. Our first aim while designing the game was to teach object oriented programming concepts, such as encapsulation and data hiding. So, implementation is not perfect but a good starting point to teach the basics of OOP.
